@@ -1,13 +1,13 @@
 # TBI-GEU-WIP-2026
 MY INTERNSHIP AT TBI-GEU WIP 2026
-HUSTLE is a student collaboration platform designed to help students connect, make friends, share ideas, and build projects together. It brings students with different interests, skills, and backgrounds into one community.
+HUSTLE is a platform designed for **university students** to make friends, discover shared interests, collaborate on projects, and grow together. It brings students from different courses, colleges, and backgrounds into one community.
 
-Students can create personalized profiles by adding their college, course, interests, skills, and previous experiences. They can explore other students’ profiles, discover people with similar interests, and send collaboration requests to connect.
+Students can create personalized profiles featuring their interests, skills, university, course, and experience. They can explore other students’ profiles, send connection requests, and find people who share their academic or personal interests.
 
-The Buddy system helps students form groups around shared ideas and goals. Once a request is accepted, students can create a Buddy group, exchange messages, discuss projects, and work together. Direct messaging and friend requests are planned features that will make personal connections easier.
+The **Buddy system** helps students form teams around common goals. Once a collaboration request is accepted, students can create a Buddy group, exchange messages, discuss ideas, and work on projects together. Future features include individual friend requests and direct messaging.
 
-HUSTLE also includes an AI matching feature that recommends students based on shared interests, skills, and courses. It explains why a person may be a good match and offers practical advice on starting a conversation or collaboration.
+HUSTLE’s **AI matching feature** recommends students based on shared interests, skills, and courses. It also explains why someone may be a suitable match and provides helpful advice for starting conversations and building collaborations.
 
-The medal system is designed to recognize meaningful contributions, teamwork, innovation, and completed projects. Students can build a portfolio that reflects their work and achievements.
+The **medal system** aims to recognize teamwork, innovation, and meaningful contributions. Students can showcase their projects and achievements as they develop their portfolios.
 
-HUSTLE aims to make campus collaboration more accessible, meaningful, and rewarding. Whether students want to find a project partner, prepare for a hackathon, learn a new skill, or meet people who share their ambitions, HUSTLE provides a space to begin.
+HUSTLE aims to make university life more connected and rewarding. Whether students are looking for a project partner, preparing for a hackathon, learning new skills, or making friends, HUSTLE provides a welcoming space to connect, collaborate, and achieve their goals together.
